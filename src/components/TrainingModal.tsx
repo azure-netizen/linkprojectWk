@@ -20,7 +20,7 @@ export function TrainingModal({
   if (!visible) {
     return null
   }
-
+//check
   const { translations } = useTranslation();
   const navigate = useNavigate();
 
