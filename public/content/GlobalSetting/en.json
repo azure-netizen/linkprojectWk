@@ -1,0 +1,30 @@
+{
+    "navbar_title": "MPBOU from where the knowledge sprouts",
+    "verify_mobile": "Verify Your Mobile Number",
+    "enter_mobile": "Enter Mobile Number",
+    "next": "Next",
+    "otp_sent": "OTP has been sent to your mobile number!",
+    "enter_otp": "Enter OTP",
+    "didnt_receive": "Didn't receive OTP?",
+    "resend_otp": "Resend OTP",
+    "wait": "Wait",
+    "verify_otp": "Verify OTP",
+    "edit_mobile": "Edit Mobile Number",
+    "unexpected_error": "An unexpected error occurred.",
+    "invalid_mobile": "Please enter a valid 10-digit mobile number.",
+    "invalid_mobile_short": "Please enter valid 10-digit mobile number.",
+    "not_registered": "Your number is not registered, Please contact to Administrator.",
+    "invalid_otp": "Please enter a valid 6-digit OTP.",
+    "wrong_otp": "Invalid OTP, Please enter valid OTP",
+    "no_training": "No training is registered for this user",
+    "not_registered_training": "You are not registered in this training please contact to admin.",
+    "page_expired": "Page is expired please contact to admin",
+    "select_training": "Please select training.",
+    "already_read": "Looks like you've already read this. Click OK to read it again or Cancel to skip.",
+    "logout": "Logout",
+    "select_training_title": "Select Training",
+    "select_training_placeholder": "Select Training",
+    "next": "Next"
+  
+  }
+  

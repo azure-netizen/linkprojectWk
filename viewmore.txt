@@ -1,0 +1,23 @@
+src/
+│
+├── api/
+│   └── api.js
+│
+├── components/
+│   ├── Loader.jsx
+│   ├── MobileVerification.jsx
+│   ├── OtpVerification.jsx
+│   ├── TrainingSelector.jsx
+│
+├── hooks/
+│   └── useAuth.js
+│
+├── pages/
+│   └── LoginPage.jsx
+│
+├── utils/
+│   ├── localStorage.js
+│   └── helpers.js
+│
+├── App.jsx
+└── main.jsx
